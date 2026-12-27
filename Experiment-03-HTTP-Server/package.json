@@ -1,0 +1,13 @@
+{
+  "name": "experiment-03-http-server",
+  "version": "1.0.0",
+  "description": "Basic HTTP server using the built-in Node.js http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "http", "server"],
+  "author": "Pranav Rastogi",
+  "license": "ISC",
+  "type": "commonjs"
+}
