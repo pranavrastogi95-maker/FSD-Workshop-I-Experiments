@@ -1,0 +1,18 @@
+{
+  "name": "experiment-04-graphql-api",
+  "version": "1.0.0",
+  "description": "Basic GraphQL API built with Express and express-graphql",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["graphql", "express", "api"],
+  "author": "Pranav Rastogi",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.3",
+    "express-graphql": "^0.12.0",
+    "graphql": "^17.1.0"
+  }
+}
