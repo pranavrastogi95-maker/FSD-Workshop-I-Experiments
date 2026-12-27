@@ -1,0 +1,13 @@
+{
+  "name": "experiment-01-event-loop",
+  "version": "1.0.0",
+  "description": "Node.js event-driven programming with EventEmitter and event loop phases",
+  "main": "event-demo.js",
+  "scripts": {
+    "start": "node event-demo.js"
+  },
+  "keywords": ["nodejs", "events", "event-loop"],
+  "author": "Pranav Rastogi",
+  "license": "ISC",
+  "type": "commonjs"
+}
