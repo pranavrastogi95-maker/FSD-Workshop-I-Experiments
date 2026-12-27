@@ -1,0 +1,13 @@
+{
+  "name": "experiment-02-file-handling",
+  "version": "1.0.0",
+  "description": "Asynchronous file CRUD operations using the Node.js fs/promises module",
+  "main": "file-crud.js",
+  "scripts": {
+    "start": "node file-crud.js"
+  },
+  "keywords": ["nodejs", "fs", "crud"],
+  "author": "Pranav Rastogi",
+  "license": "ISC",
+  "type": "commonjs"
+}
