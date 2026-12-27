@@ -1,0 +1,13 @@
+{
+  "name": "experiment-05-crud-routes",
+  "version": "1.0.0",
+  "description": "In-memory GET, POST, PUT, and DELETE routing in Node.js HTTP server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["nodejs", "http", "crud", "routing"],
+  "author": "Pranav Rastogi",
+  "license": "ISC",
+  "type": "commonjs"
+}
